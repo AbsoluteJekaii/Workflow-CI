@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/807bbe7cde9e4156accc16348504a5ac/artifacts
+end_time: 1797609999519
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 807bbe7cde9e4156accc16348504a5ac
+run_name: clean-snail-285
+run_uuid: 807bbe7cde9e4156accc16348504a5ac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797609990433
+status: 3
+tags: []
+user_id: runner
