@@ -12,7 +12,6 @@ permissions:
   contents: write
 
 env:
-  MLFLOW_TRACKING_URI: file:./mlruns
   IMAGE_NAME: telco-churn-model
 
 jobs:
