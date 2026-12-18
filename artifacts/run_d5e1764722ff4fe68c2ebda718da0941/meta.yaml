@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/d5e1764722ff4fe68c2ebda718da0941/artifacts
+end_time: 1797608493644
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d5e1764722ff4fe68c2ebda718da0941
+run_name: selective-shrimp-866
+run_uuid: d5e1764722ff4fe68c2ebda718da0941
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797608484743
+status: 3
+tags: []
+user_id: runner

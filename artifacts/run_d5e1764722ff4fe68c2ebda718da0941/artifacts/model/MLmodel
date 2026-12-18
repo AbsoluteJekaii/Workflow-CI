@@ -1,0 +1,49 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.0
+mlflow_version: 2.19.0
+model_size_bytes: 15869543
+model_uuid: bb05d322e0ea430896561c3186b28bdb
+run_id: d5e1764722ff4fe68c2ebda718da0941
+signature:
+  inputs: '[{"type": "double", "name": "gender", "required": true}, {"type": "double",
+    "name": "SeniorCitizen", "required": true}, {"type": "double", "name": "Partner",
+    "required": true}, {"type": "double", "name": "Dependents", "required": true},
+    {"type": "double", "name": "tenure", "required": true}, {"type": "double", "name":
+    "PhoneService", "required": true}, {"type": "double", "name": "PaperlessBilling",
+    "required": true}, {"type": "double", "name": "MonthlyCharges", "required": true},
+    {"type": "double", "name": "TotalCharges", "required": true}, {"type": "double",
+    "name": "MultipleLines_No phone service", "required": true}, {"type": "double",
+    "name": "MultipleLines_Yes", "required": true}, {"type": "double", "name": "InternetService_Fiber
+    optic", "required": true}, {"type": "double", "name": "InternetService_No", "required":
+    true}, {"type": "double", "name": "OnlineSecurity_No internet service", "required":
+    true}, {"type": "double", "name": "OnlineSecurity_Yes", "required": true}, {"type":
+    "double", "name": "OnlineBackup_No internet service", "required": true}, {"type":
+    "double", "name": "OnlineBackup_Yes", "required": true}, {"type": "double", "name":
+    "DeviceProtection_No internet service", "required": true}, {"type": "double",
+    "name": "DeviceProtection_Yes", "required": true}, {"type": "double", "name":
+    "TechSupport_No internet service", "required": true}, {"type": "double", "name":
+    "TechSupport_Yes", "required": true}, {"type": "double", "name": "StreamingTV_No
+    internet service", "required": true}, {"type": "double", "name": "StreamingTV_Yes",
+    "required": true}, {"type": "double", "name": "StreamingMovies_No internet service",
+    "required": true}, {"type": "double", "name": "StreamingMovies_Yes", "required":
+    true}, {"type": "double", "name": "Contract_One year", "required": true}, {"type":
+    "double", "name": "Contract_Two year", "required": true}, {"type": "double", "name":
+    "PaymentMethod_Credit card (automatic)", "required": true}, {"type": "double",
+    "name": "PaymentMethod_Electronic check", "required": true}, {"type": "double",
+    "name": "PaymentMethod_Mailed check", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-12-18 15:41:29.677545'
